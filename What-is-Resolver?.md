@@ -1,5 +1,5 @@
 
-_Resolver_ is a **Computational math engine**. Its applications are wide: from the high school student to the University researcher.
+_Resolver_ is a **mathematical computation software** built in ASP .NET MVC4. Can be used for plenty of applications, but at the moment we are at the very beginning of the development.
 
 ## How should it work?
-Well, we are trying to make it working as simple as possible for the inexperienced users. What could be simpler than typing an expression and click a button to obtain the result?
+Well, we are trying to make it work in the easiest way possible for inexperienced users. Its basic UI consists of just a textbox and a button!
